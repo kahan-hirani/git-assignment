@@ -1,2 +1,3 @@
 Name: Kahan Hirani
 City: Bhavnagar
+Skills: Python, SQL
